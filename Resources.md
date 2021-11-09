@@ -8,4 +8,4 @@ Welcome to the sockets wiki!
 
 - WebSocket layer/network: https://channels.readthedocs.io/en/stable/topics/channel_layers.html
 
-- Redis, am in-memory PUBSUB server: https://try.redis.io/
+- Redis, an in-memory PUBSUB server: https://try.redis.io/
